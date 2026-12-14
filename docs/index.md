@@ -96,7 +96,7 @@ provider "brightbox" {
 
 Usage:
 
-```hcl
+```sh
 $ export BRIGHTBOX_USER_NAME="someone@example.com"
 $ export BRIGHTBOX_PASSWORD="secretpassword"
 $ export BRIGHTBOX_ACCOUNT="acc-diffr"
@@ -116,7 +116,7 @@ provider "brightbox" {
 
 Usage:
 
-```hcl
+```sh
 $ export BRIGHTBOX_CLIENT="cli-testy"
 $ export BRIGHTBOX_CLIENT_SECRET="secretcode"
 $ terraform plan

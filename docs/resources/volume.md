@@ -39,6 +39,7 @@ The following arguments are supported:
 * `filesystem_label` - (Optional) Label given to the filesystem on the volume. Up to 12 characters.
 * `filesystem_type` - (Optional) Format of the filesystem on the volume. Either `ext4` or `xfs`. One of `image`, `filesystem_type` or `source` is required.
 * `image` - (Optional) Image used to create the volume. One of `image`, `filesystem_type` or `source` is required.
+* `locked` - (Optional) Set to true to stop the volume from being deleted
 * `serial` - (Optional) Volume Serial Number. Up to 20 characters.
 * `server` - (Optional) The ID of the server this volume should be attached to.
 * `size` - (Optional) Disk size in megabytes
