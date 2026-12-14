@@ -7,7 +7,7 @@ resources.
 
 ```hcl
 data "brightbox_image" "ubuntu_lts" {
-  name        = "^ubuntu-xenial.*server$"
+  name        = "^ubuntu-resolute.*server$"
   arch        = "x86_64"
   official    = true
   most_recent = true
