@@ -7,24 +7,24 @@ modify, and delete Volumes.
 
 ```hcl
 resource "brightbox_volume" "boot_disk" {
-  name = "Terraform web server example boot disk"
+  name  = "Terraform web server example boot disk"
   image = data.brightbox_image.ubuntu_lts.id
-  size = 61440
+  size  = 61440
 }
 
 resource "brightbox_volume" "data_disk" {
-  name = "Terraform web server example data disk"
-  size = 40960
-  serial = "TWS_DATA_DISK"
-  filesystem_type = "xfs"
+  name             = "Terraform web server example data disk"
+  size             = 40960
+  serial           = "TWS_DATA_DISK"
+  filesystem_type  = "xfs"
   filesystem_label = "data_area"
-  server = brightbox_server.web.id
+  server           = brightbox_server.web.id
 }
 
 resource "brightbox_server" "web" {
-  name  = "Terraform web server example"
+  name   = "Terraform web server example"
   volume = brightbox_volume.boot_disk.id
-  type  = data.brightbox_server_type.nbs_type.id
+  type   = data.brightbox_server_type.nbs_type.id
 }
 
 ```

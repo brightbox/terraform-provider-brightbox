@@ -7,25 +7,25 @@ Provides a Brightbox CloudIP resource.
 ```hcl
 resource "brightbox_cloudip" "web-public" {
   target = brightbox_server.web.interface
-  name = "web-1 public address"
+  name   = "web-1 public address"
   port_translator {
-	  protocol = "tcp"
-	  incoming = 80
-	  outgoing = 8080
+    protocol = "tcp"
+    incoming = 80
+    outgoing = 8080
   }
   port_translator {
-	  protocol = "udp"
-	  incoming = 53
-	  outgoing = 8053
+    protocol = "udp"
+    incoming = 53
+    outgoing = 8053
   }
 }
 
 resource "brightbox_server" "web" {
-  image  = "img-testy"
-  name   = "web-1"
-  zone = "gb1-a"
-  type = "512mb.ssd"
-  server_groups = [ "grp-testy" ]
+  image         = "img-testy"
+  name          = "web-1"
+  zone          = "gb1-a"
+  type          = "512mb.ssd"
+  server_groups = ["grp-testy"]
 }
 ```
 

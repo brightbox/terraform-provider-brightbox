@@ -9,11 +9,11 @@ modify, and delete Servers. Servers also support
 ```hcl
 # Create a new 512Mb SSD Web Server in the gb1-a zone
 resource "brightbox_server" "web" {
-  image  = "img-testy"
-  name   = "web-1"
-  zone = "gb1-a"
-  type = "512mb.ssd"
-  server_groups = [ "grp-testy" ]
+  image         = "img-testy"
+  name          = "web-1"
+  zone          = "gb1-a"
+  type          = "512mb.ssd"
+  server_groups = ["grp-testy"]
 }
 ```
 

@@ -7,33 +7,33 @@ modify, and delete Database Servers.
 
 ```hcl
 resource "brightbox_database_server" "default" {
-	name = "Default DB"
-	description = "Default DB used by servers"
-	database_engine = "mysql"
-	database_version = "8.0"
-	database_type = data.brightbox_database_type.ssd-4gb.id
-	maintenance_weekday = 5
-	maintenance_hour = 4
-	snapshots_schedule = "0 5 * * *"
-	allow_access = [
-		brightbox_server_group.barfoo.id,
-		brightbox_server.foobar.id,
-		"158.152.1.65/32"
-	]
+  name                = "Default DB"
+  description         = "Default DB used by servers"
+  database_engine     = "mysql"
+  database_version    = "8.0"
+  database_type       = data.brightbox_database_type.ssd-4gb.id
+  maintenance_weekday = 5
+  maintenance_hour    = 4
+  snapshots_schedule  = "0 5 * * *"
+  allow_access = [
+    brightbox_server_group.barfoo.id,
+    brightbox_server.foobar.id,
+    "158.152.1.65/32"
+  ]
 }
 
 data "brightbox_database_type" "ssd-4gb" {
-	name = "^SSD 4GB$"
+  name = "^SSD 4GB$"
 }
 
 resource "brightbox_server" "foobar" {
-	name = "database access"
-	image = "img-testy"
-	server_groups = [ brightbox_server_group.barfoo.id ]
+  name          = "database access"
+  image         = "img-testy"
+  server_groups = [brightbox_server_group.barfoo.id]
 }
 
 resource "brightbox_server_group" "barfoo" {
-	name = "database access group"
+  name = "database access group"
 }
 ```
 

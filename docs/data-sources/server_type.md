@@ -7,7 +7,7 @@ resources.
 
 ```hcl
 data "brightbox_server_type" "nbs-4gb" {
-	handle = "^4gb.nbs$"
+  handle = "^4gb.nbs$"
 }
 ```
 

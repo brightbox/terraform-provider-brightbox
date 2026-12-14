@@ -7,7 +7,7 @@ resources.
 
 ```hcl
 data "brightbox_database_type" "ssd-4gb" {
-	name = "^SSD 4GB$"
+  name = "^SSD 4GB$"
 }
 ```
 

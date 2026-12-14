@@ -11,7 +11,7 @@ Use the navigation to the left to read about the available resources.
 terraform {
   required_providers {
     brightbox = {
-      source = "brightbox/brightbox"
+      source  = "brightbox/brightbox"
       version = "~> 3.0"
     }
   }
@@ -22,7 +22,7 @@ terraform {
 provider "brightbox" {
   username = var.user_email_address
   password = var.user_secret_password
-  account = var.account_to_work_on
+  account  = var.account_to_work_on
 }
 
 # Create a web server
