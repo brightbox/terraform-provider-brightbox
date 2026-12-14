@@ -6,7 +6,7 @@ resources.
 ## Example Usage
 
 ```hcl
-data "brightbox_server_type" "4gb" {
+data "brightbox_server_type" "nbs-4gb" {
 	handle = "^4gb.nbs$"
 }
 ```

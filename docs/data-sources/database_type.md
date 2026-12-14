@@ -6,7 +6,7 @@ resources.
 ## Example Usage
 
 ```hcl
-data "brightbox_database_type" "4gb" {
+data "brightbox_database_type" "ssd-4gb" {
 	name = "^SSD 4GB$"
 }
 ```
