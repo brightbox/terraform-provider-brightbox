@@ -51,25 +51,24 @@ resource "brightbox_firewall_rule" "default_icmp" {
 }
 
 resource "brightbox_volume" "boot_disk" {
-  name = "Terraform web server example boot disk"
+  name  = "Terraform web server example boot disk"
   image = data.brightbox_image.ubuntu_lts.id
-  size = 61440
+  size  = 61440
 }
 
 resource "brightbox_volume" "data_disk" {
-  name = "Terraform web server example data disk"
-  size = 40960
-  serial = "TWS_DATA_DISK"
-  filesystem_type = "xfs"
+  name             = "Terraform web server example data disk"
+  size             = 40960
+  serial           = "TWS_DATA_DISK"
+  filesystem_type  = "xfs"
   filesystem_label = "data_area"
 }
 
 resource "brightbox_server" "web" {
-
-  name  = "Terraform web server example"
-  volume = brightbox_volume.boot_disk.id
+  name         = "Terraform web server example"
+  volume       = brightbox_volume.boot_disk.id
   data_volumes = [brightbox_volume.data_disk.id]
-  type  = data.brightbox_server_type.nbs_type.id
+  type         = data.brightbox_server_type.nbs_type.id
 
   # Our Security group to allow HTTP and SSH access
   server_groups = [brightbox_server_group.default.id]
@@ -84,7 +83,7 @@ resource "brightbox_server" "web" {
 }
 
 data "brightbox_image" "ubuntu_lts" {
-  name        = "^ubuntu-xenial.*server$"
+  name        = "^ubuntu-resolute.*server$"
   arch        = "x86_64"
   official    = true
   most_recent = true
