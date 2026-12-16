@@ -9,11 +9,11 @@ modify, and delete Servers. Servers also support
 ```hcl
 # Create a new 512Mb SSD Web Server in the gb1-a zone
 resource "brightbox_server" "web" {
-  image  = "img-testy"
-  name   = "web-1"
-  zone = "gb1-a"
-  type = "512mb.ssd"
-  server_groups = [ "grp-testy" ]
+  image         = "img-testy"
+  name          = "web-1"
+  zone          = "gb1-a"
+  type          = "512mb.ssd"
+  server_groups = ["grp-testy"]
 }
 ```
 
@@ -62,7 +62,7 @@ The following attributes are exported:
 * `ipv4_address` - the public IPV4 address of the server. Appears if a cloud ip is mapped
 * `status` - Current state of the server, usually `active`, `inactive`
 or `deleted`
-* `snapshot_schedule_next_at` - Time in UTC of approximately when the next scheduled snapshot will run.
+* `snapshots_schedule_next_at` - Time in UTC of approximately when the next scheduled snapshot will run.
 * `username` - The username used to log onto the server
 
 ## Import

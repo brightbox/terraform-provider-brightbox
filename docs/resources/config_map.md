@@ -9,7 +9,7 @@ modify, and delete Config Maps.
 # Default Config Map
 resource "brightbox_config_map" "default" {
   name = "Terraform config map"
-  data = {"hostname":"tester", "ram": "1024"}
+  data = { "hostname" : "tester", "ram" : "1024" }
 }
 ```
 

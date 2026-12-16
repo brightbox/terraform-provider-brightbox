@@ -7,8 +7,8 @@ use in other resources.
 
 ```hcl
 data "brightbox_database_snapshot" "today" {
-	name = "Main db"
-	most_recent = true
+  name        = "Main db"
+  most_recent = true
 }
 ```
 

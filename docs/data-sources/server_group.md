@@ -7,7 +7,7 @@ resources.
 
 ```hcl
 data "brightbox_server_group" "default" {
-	name = "^default$"
+  name = "^default$"
 }
 ```
 

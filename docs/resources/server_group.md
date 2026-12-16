@@ -13,11 +13,11 @@ resource "brightbox_server_group" "default" {
 
 # Create a new 512Mb SSD Web Server in the gb1-a zone
 resource "brightbox_server" "web" {
-  image  = "img-testy"
-  name   = "web-1"
-  zone = "gb1-a"
-  type = "512mb.ssd"
-  server_groups = [ brightbox_server_group.default.id ]
+  image         = "img-testy"
+  name          = "web-1"
+  zone          = "gb1-a"
+  type          = "512mb.ssd"
+  server_groups = [brightbox_server_group.default.id]
 }
 ```
 

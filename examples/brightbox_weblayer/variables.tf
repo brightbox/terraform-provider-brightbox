@@ -1,6 +1,6 @@
 variable "web_image" {
   description = "search string for server image"
-  default     = "^ubuntu-focal.*server$"
+  default     = "^ubuntu-resolute.*server$"
 }
 
 variable "web_type" {
